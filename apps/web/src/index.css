@@ -1,0 +1,290 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Soft Studio ink palette */
+    --pm-ink: #22303f;
+    --pm-body: #46556a;
+    --pm-muted: #7c8794;
+    --pm-action: #4338ca;
+    --pm-action-soft: #eceafb;
+    --pm-sage: #3c6b46;
+    --pm-sage-soft: #e4f0e4;
+    --pm-warm: #9a6428;
+    --pm-warm-soft: #fdf0e3;
+    --pm-cool: #0e7490;
+    --pm-cool-soft: #d9f2f0;
+    --pm-grape: #6d3f9e;
+    --pm-grape-soft: #efe3fb;
+    --pm-violet: #4b51a8;
+    --pm-violet-soft: #e8eafb;
+
+    /* Surfaces & fields */
+    --pm-field: linear-gradient(160deg, #eef1ec, #e7ebf2);
+    --pm-surface-rgb: 255 255 255; /* cards */
+    --pm-wash: #edf1f7; /* ghost hover / soft chip fill */
+    --pm-inset: #f0f3f7; /* input inset fill */
+    --pm-panel: #f6f8fb; /* subtle panel background */
+    --pm-selected: #f3f8ff; /* selected option card */
+    --pm-line: #eef1f5; /* hairline borders */
+    --pm-line-strong: #e3e8ef;
+    --pm-dash: #c9d3df; /* dashed empty-state borders */
+    --pm-quote: #f6f9fd; /* prose blockquote tint */
+    --pm-code: #f3f6f4; /* prose code tint */
+    --pm-stripe: #f8fafc; /* table zebra stripe */
+
+    /* Shadows */
+    --pm-shadow-card: 0 10px 28px rgba(60, 75, 95, 0.12);
+    --pm-shadow-card-hover: 0 14px 34px rgba(60, 75, 95, 0.18);
+    --pm-shadow-sm: 0 4px 14px rgba(60, 75, 95, 0.08);
+    --pm-bar-shadow: rgba(60, 75, 95, 0.28);
+    --pm-shimmer: rgba(255, 255, 255, 0.75);
+
+    /* Attention chip tints */
+    --pm-chip-review-bg: #fbeedd;
+    --pm-chip-review-fg: #8a5a22;
+    --pm-chip-dates-bg: #fcebe3;
+    --pm-chip-dates-fg: #9a5a3c;
+    --pm-chip-nodocs-bg: #f7efe2;
+    --pm-chip-nodocs-fg: #86683a;
+
+    /* shadcn tokens mapped to the Soft Studio palette */
+    --background: 0 0% 100%;
+    --foreground: 211 30% 19%; /* #22303f */
+    --card: 0 0% 100%;
+    --card-foreground: 211 30% 19%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 211 30% 19%;
+    --primary: 245 58% 51%; /* #4338ca */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 216 38% 95%; /* #edf1f7 */
+    --secondary-foreground: 245 58% 51%;
+    --muted: 216 38% 95%;
+    --muted-foreground: 213 10% 53%; /* #7c8794 */
+    --accent: 216 38% 95%; /* ghost hover #edf1f7 */
+    --accent-foreground: 211 30% 19%;
+    --destructive: 0 60% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 26% 95%; /* #eef1f5 hairline */
+    --input: 214 20% 89%;
+    --ring: 245 58% 51%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Studio Ink palette */
+    --pm-ink: #e6ebf2;
+    --pm-body: #a9b4c2;
+    --pm-muted: #67737f;
+    --pm-action: #8b83f5;
+    --pm-action-soft: #201c3c;
+    --pm-sage: #93c7a1;
+    --pm-sage-soft: #14271a;
+    --pm-warm: #d8a96a;
+    --pm-warm-soft: #2c2113;
+    --pm-cool: #7fd4dc;
+    --pm-cool-soft: #0e2a2e;
+    --pm-grape: #c5a3ea;
+    --pm-grape-soft: #251a33;
+    --pm-violet: #a9aff0;
+    --pm-violet-soft: #1b1e38;
+
+    /* Surfaces & fields */
+    --pm-field: linear-gradient(160deg, #101418, #0d1117);
+    --pm-surface-rgb: 22 27 34; /* #161b22 cards */
+    --pm-wash: #1d242e;
+    --pm-inset: #1a2029;
+    --pm-panel: #11161d;
+    --pm-selected: #15233a;
+    --pm-line: #232b36;
+    --pm-line-strong: #2b3441;
+    --pm-dash: #39444f;
+    --pm-quote: #141d28;
+    --pm-code: #131a1f;
+    --pm-stripe: #121820;
+
+    /* Shadows */
+    --pm-shadow-card: 0 10px 28px rgba(0, 0, 0, 0.45);
+    --pm-shadow-card-hover: 0 14px 34px rgba(0, 0, 0, 0.55);
+    --pm-shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+    --pm-bar-shadow: rgba(0, 0, 0, 0.5);
+    --pm-shimmer: rgba(255, 255, 255, 0.06);
+
+    /* Attention chip tints */
+    --pm-chip-review-bg: #2a2114;
+    --pm-chip-review-fg: #d3a868;
+    --pm-chip-dates-bg: #2a1d16;
+    --pm-chip-dates-fg: #d99e7d;
+    --pm-chip-nodocs-bg: #262013;
+    --pm-chip-nodocs-fg: #c6ab74;
+
+    /* shadcn tokens mapped to Studio Ink */
+    --background: 216 28% 7%; /* #0d1117 */
+    --foreground: 215 32% 92%; /* #e6ebf2 */
+    --card: 215 21% 11%; /* #161b22 */
+    --card-foreground: 215 32% 92%;
+    --popover: 215 21% 11%;
+    --popover-foreground: 215 32% 92%;
+    --primary: 245 85% 74%; /* #8b83f5 */
+    --primary-foreground: 244 40% 14%; /* #19173a */
+    --secondary: 214 23% 15%; /* #1d242e */
+    --secondary-foreground: 245 85% 74%;
+    --muted: 214 23% 15%;
+    --muted-foreground: 210 10% 45%; /* #67737f */
+    --accent: 214 23% 15%;
+    --accent-foreground: 215 32% 92%;
+    --destructive: 0 50% 55%;
+    --destructive-foreground: 215 32% 92%;
+    --border: 213 21% 17%; /* #232b36 hairline */
+    --input: 213 19% 22%;
+    --ring: 245 85% 74%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    /* Backstop behind the fixed field gradient: the `background:` shorthand on
+       body clears its background-color, so overscroll and below-the-fold areas
+       would otherwise flash white in dark mode. */
+    background-color: hsl(var(--background));
+  }
+  body {
+    @apply font-sans antialiased;
+    color: var(--pm-body);
+    background: var(--pm-field) fixed;
+    min-height: 100vh;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--pm-ink);
+  }
+  ::selection {
+    background: var(--pm-action-soft);
+    color: var(--pm-action);
+  }
+}
+
+@layer utilities {
+  /* Orchestrated landing load: stagger via animation-delay on consumers */
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .fade-up {
+    animation: fade-up 0.45s ease-out both;
+  }
+
+  /* Skeleton shimmer: soft sweep on cards */
+  @keyframes shimmer {
+    100% {
+      transform: translateX(100%);
+    }
+  }
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+  .shimmer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, var(--pm-shimmer), transparent);
+    animation: shimmer 1.6s ease-in-out infinite;
+  }
+
+  /* Micro-delight (signature-set 1.4): destination column dot pulse on drop */
+  @keyframes dot-pulse {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.8);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+  .dot-pulse {
+    animation: dot-pulse 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+
+  /* Gantt bar settle: spring-feel snap to committed position on drop */
+  .gantt-settle {
+    transition:
+      x 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+      width 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+      opacity 0.15s ease-out;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fade-up,
+    .dot-pulse {
+      animation: none;
+    }
+    .gantt-settle {
+      transition: none;
+    }
+  }
+}
+
+/* Tiptap / prose base styles */
+.ProseMirror {
+  color: var(--pm-body);
+}
+.ProseMirror h1,
+.ProseMirror h2,
+.ProseMirror h3 {
+  font-family: 'Bricolage Grotesque', 'Schibsted Grotesk', sans-serif;
+  color: var(--pm-ink);
+}
+.ProseMirror ::selection {
+  background: var(--pm-action-soft);
+  color: var(--pm-action);
+}
+
+/* ============================================================
+   Morph transitions (Spec 1.3) — View Transitions API
+   Default 180ms ease-out crossfade for navigations run via
+   navigateWithTransition; shared-element morphs come from
+   per-element view-transition-name (see src/lib/transitions.ts).
+   JS already skips transitions for reduced-motion users; the
+   reduce block below is a CSS backstop.
+   ============================================================ */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 180ms;
+  animation-timing-function: ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-image-pair(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
